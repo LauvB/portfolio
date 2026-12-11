@@ -232,6 +232,34 @@ function renderProjects() {
         `
         : "";
 
+      const projectLinks = project.links || [
+        {
+          label: translations[currentLanguage]["projects.view"],
+          url: project.github,
+        },
+      ];
+
+      const actions = `
+        <div class="project-actions">
+          ${projectLinks
+            .map(
+              (link) => `
+                <a
+                  href="${link.url}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  <i class="fab fa-github"></i>
+                  ${link.label}
+                  <span>↗</span>
+                </a>
+              `,
+            )
+            .join("")}
+        </div>
+      `;
+
       return `
         <article class="project-card project-horizontal">
 
@@ -261,18 +289,7 @@ function renderProjects() {
                 .join("")}
             </div>
 
-            <div class="project-actions">
-              <a
-                href="${project.github}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fab fa-github"></i>
-                ${translations[currentLanguage]["projects.view"]}
-                <span>↗</span>
-              </a>
-            </div>
+            ${actions}
 
           </div>
         </article>

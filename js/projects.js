@@ -3,7 +3,8 @@ const projects = [
     id: "banking-api",
     title: "Banking API",
     category: "software",
-    image: "./assets/banking-api.svg",
+    image:
+      "https://raw.githubusercontent.com/LauvB/banking-api/refs/heads/main/docs/images/Successful_POST_accounts_response.png",
 
     description: {
       es: "API REST bancaria desarrollada con Java y Spring Boot. Incluye operaciones de cuentas, transferencias, autenticación, autorización y pruebas de integración.",
@@ -20,6 +21,111 @@ const projects = [
     ],
 
     github: "https://github.com/LauvB/banking-api",
+  },
+
+  {
+    id: "edutrack",
+    title: "EduTrack",
+    category: "software",
+    image: "./assets/edutrack.png",
+
+    description: {
+      es: "Aplicación web para la gestión académica, con autenticación y funcionalidades diferenciadas según los roles de administrador, profesor y estudiante. Desarrollé el backend con NestJS y el frontend con React, integrando ambos mediante una API.",
+      en: "Academic management web application featuring authentication and role-based functionality for administrators, professors and students. Built the backend with NestJS and the frontend with React, integrating both through an API.",
+    },
+
+    technologies: [
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "TypeORM",
+      "React",
+      "Tailwind CSS",
+    ],
+
+    links: [
+      {
+        label: "Frontend",
+        url: "https://github.com/LauvB/edutrack-frontend",
+      },
+      {
+        label: "Backend",
+        url: "https://github.com/LauvB/edutrack",
+      },
+    ],
+  },
+
+  {
+    id: "custom-t-shirt-marketplace",
+    title: "Custom T-Shirt Marketplace",
+    category: "software",
+    image:
+      "https://raw.githubusercontent.com/LauvB/proyectoFIS/refs/heads/master/public/catalogo.png",
+
+    description: {
+      es: "Proyecto grupal de comercio electrónico que permite explorar diseños de artistas y personalizar camisetas. Incluye funcionalidades para clientes y artistas, persistencia de datos y autenticación de usuarios.",
+      en: "Team-developed e-commerce project that allows users to explore artists' designs and customize T-shirts. Includes customer and artist functionality, data persistence and user authentication.",
+    },
+
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Prisma",
+      "SQLite",
+      "NextAuth",
+      "Tailwind CSS",
+    ],
+
+    github: "https://github.com/LauvB/proyectoFIS",
+  },
+
+  {
+    id: "rick-crud-client",
+    title: "Rick & Morty CRUD Client",
+    category: "software",
+    image: "./assets/rick-crud.png",
+
+    description: {
+      es: "Aplicación cliente desarrollada con NestJS y TypeScript para interactuar con información de personajes de Rick and Morty. Permite trabajar con operaciones CRUD e integrar datos provenientes de una API.",
+      en: "Client application built with NestJS and TypeScript to interact with Rick and Morty character data. It supports CRUD operations and integrates information from an API.",
+    },
+
+    technologies: ["NestJS", "TypeScript"],
+
+    github: "https://github.com/LauvB/Rick-Crud-Client",
+  },
+
+  {
+    id: "interactive-story-compiler",
+    title: "Interactive Story Compiler",
+    category: "software",
+    image: "./assets/interactive-story-compiler.png",
+
+    description: {
+      es: "Compilador desarrollado en Python para interpretar historias interactivas. Implementa análisis léxico, sintáctico y semántico, junto con una interfaz gráfica para interactuar con las historias.",
+      en: "Python-based compiler for interpreting interactive stories. Implements lexical, syntactic and semantic analysis, along with a graphical interface for interacting with the stories.",
+    },
+
+    technologies: ["Python", "Compiler Design", "Lexical Analysis", "Parsing"],
+
+    github: "https://github.com/LauvB/Interactive-Story-Compiler",
+  },
+
+  {
+    id: "kanban-board",
+    title: "Kanban Board",
+    category: "software",
+    image: "./assets/kanban-board.png",
+
+    description: {
+      es: "Tablero Kanban para organizar tareas y gestionar su progreso mediante columnas. Incluye interacción con elementos de la interfaz y almacenamiento local para conservar la información.",
+      en: "Kanban board for organizing tasks and tracking their progress through columns. Includes interactive interface elements and local storage to preserve information.",
+    },
+
+    technologies: ["JavaScript", "HTML", "CSS", "LocalStorage"],
+
+    github: "https://github.com/LauvB/Kanban-Board",
   },
 
   {
